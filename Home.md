@@ -1,3 +1,3 @@
 # Welcome to the crisp-t wiki!
 
-_Work in progress_
+* [[Getting Started]]
