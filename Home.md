@@ -1,5 +1,6 @@
 # Welcome to the crisp-t wiki!
 
 * [[Getting Started]]
-* Demos
-> [[COVID19 Tweets]]
+
+## Demos
+1.  [[COVID19 Tweets]]
