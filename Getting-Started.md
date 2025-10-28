@@ -1,3 +1,24 @@
 * CRISP-T is a Python package that can be installed using pip and used from the command line. Your system should have Python 3.11 or higher and pip installed. You can download and install Python for your operating system [[here|https://www.python.org/downloads/]]. Optionally, CRISP-T can be imported into Python scripts or Jupyter notebooks.
 
 * [[uv|https://docs.astral.sh/uv/]] is recommended, but not necessary.
+
+* [[Installing packages in a virtual environment using pip and venv|https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/]] is recommended if you are not using uv.
+
+### Include machine learning features for numeric data analysis (Recommended):
+
+```bash
+pip install crisp-t[ml]
+```
+
+### If you are doing only textual analysis, a minimal install is possible as below:
+
+```bash
+pip install crisp-t
+```
+
+### In rare cases, you may need XGBoost for gradient boosting features (Optional):
+
+```bash
+pip install crisp-t[xg]
+```
+* Mac users need to install libomp: `brew install libomp` for XGBoost to work. (Needed only if you want to use XGBoost)
