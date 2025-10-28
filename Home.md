@@ -8,10 +8,22 @@
 *  [[Smishing dataset]]
 *  [[COVID19 Tweets]]
 
-## Advanced Methods
+## Methods
 
-* Latent Dirichlet Allocation
-* Topological Data Analysis 
+### Textual
+
+* [[Latent Dirichlet Allocation]]
+* [[NLP based techniques]]
+
+### Numeric
+
+* [[Predictive Methods]]
+* [[Clustering]]
+* [[Topological Data Analysis]]
+
+## Visualization
+
+* Work in progress
 
 ## Sense-making
 
