@@ -1,3 +1,6 @@
+## Step 0:
+
+* Follow the [[Getting started]] instructions to install CRISP-T.
 
 ## Step 1: Download data
 
