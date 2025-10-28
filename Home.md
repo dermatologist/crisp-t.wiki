@@ -13,6 +13,10 @@
 * Latent Dirichlet Allocation
 * Topological Data Analysis 
 
-## Triangulation
+## Sense-making
+
+* Work in progress
+
+## Sense-making with AI (MCP Server)
 
 * Work in progress
