@@ -4,6 +4,15 @@
 
 ## Demos
 
-1.  [[Covid narratives]]
-2.  [[Smishing dataset]]
-3.  [[COVID19 Tweets]]
+*  [[Covid narratives]]
+*  [[Smishing dataset]]
+*  [[COVID19 Tweets]]
+
+## Advanced Methods
+
+* Latent Dirichlet Allocation
+* Topological Data Analysis 
+
+## Triangulation
+
+* Work in progress
