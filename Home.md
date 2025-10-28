@@ -3,4 +3,7 @@
 * [[Getting Started]]
 
 ## Demos
-1.  [[COVID19 Tweets]]
+
+1.  [[Covid narratives]]
+2.  [[Smishing dataset]]
+3.  [[COVID19 Tweets]]
