@@ -14,6 +14,10 @@
 
 * [[Latent Dirichlet Allocation]]
 * [[NLP based techniques]]
+* [[Summarization techniques]]
+
+  * Extractive summarization
+  * Abstractive summarization
 
 ### Numeric
 
@@ -23,12 +27,16 @@
 
 ## Visualization
 
-* Work in progress
+* Documentation work in progress (See the repo's [[README for details|https://github.com/dermatologist/crisp-t]]
 
-## Sense-making
+## Semantic filtering
+
+* Documentation work in progress (See the repo's [[README for details|https://github.com/dermatologist/crisp-t]]
+
+* Documentation work in progress (See the repo's [[README for details|https://github.com/dermatologist/crisp-t]]
 
 * Work in progress
 
 ## Sense-making with AI (MCP Server)
 
-* Work in progress
+* Documentation work in progress (See the repo's [[README for details|https://github.com/dermatologist/crisp-t]]
