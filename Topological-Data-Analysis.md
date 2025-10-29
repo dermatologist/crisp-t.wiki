@@ -4,7 +4,8 @@ WIP
 
 ## Demo
 
-* Follow steps 0-3 from [[Covid narratives]] to download and import data.
+* [[Getting started]] page explains how to import your data.
+* If you want to use sample data, follow steps 0-3 from [[Covid narratives]] to download and import data.
 * Let us do a TDA analysis to see the shape of the data.
 * parameters to --tdabm are specified as follows: *outcome:varables:radius*
 
