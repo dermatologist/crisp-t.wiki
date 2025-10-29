@@ -33,10 +33,10 @@
 
 * Documentation work in progress (See the repo's [[README for details|https://github.com/dermatologist/crisp-t]]
 
+## Human Sense-making and triangulation
+
 * Documentation work in progress (See the repo's [[README for details|https://github.com/dermatologist/crisp-t]]
 
-* Work in progress
-
-## Sense-making with AI (MCP Server)
+## Collaborative Sense-making with AI (MCP Server)
 
 * Documentation work in progress (See the repo's [[README for details|https://github.com/dermatologist/crisp-t]]
