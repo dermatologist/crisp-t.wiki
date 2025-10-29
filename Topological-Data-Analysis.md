@@ -20,6 +20,8 @@ crispt --inp crisp_input --tdabm relaxed:self_time,sleep_bal,time_dp,travel_time
 crispviz --inp crisp_input --tdabm --out viz_out/
 ```
 
+* The PNG file with the visualization will be created in the --out folder.
+
 <p align="center">
   <img src="https://github.com/dermatologist/crisp-t/blob/develop/notes/tdabm.jpg" />
 </p>
