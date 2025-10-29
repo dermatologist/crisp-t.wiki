@@ -11,13 +11,13 @@ WIP
 
 ```bash
 
-crispt --tdabm relaxed:self_time,sleep_bal,time_dp,travel_time:0.6 --out crisp_input
+crispt --inp crisp_input --tdabm relaxed:self_time,sleep_bal,time_dp,travel_time:0.6 --out crisp_input
 
 ```
 * Let us visualize the TDA network.
 
 ```bash
-crispviz --tdabm --out viz_out/
+crispviz --inp crisp_input --tdabm --out viz_out/
 ```
 
 <p align="center">
