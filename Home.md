@@ -22,21 +22,27 @@
 ### Numeric
 
 * [[Predictive Methods]]
+* [[DecisionTrees|Decision Trees]]
+* [[Regression]]
 * [[Clustering]]
 * [[Topological Data Analysis]]
 
 ## Visualization
 
-* Documentation work in progress (See the repo's [[README for details|https://github.com/dermatologist/crisp-t]]
+* [[Visualization]] — figures and dashboards with `crispviz` (See repo [[README|https://github.com/dermatologist/crisp-t]])
 
 ## Semantic filtering
 
-* Documentation work in progress (See the repo's [[README for details|https://github.com/dermatologist/crisp-t]]
+* [[Semantic-filtering|Semantic filtering]] — align text and numbers via shared IDs and filters (See repo [[README|https://github.com/dermatologist/crisp-t]])
 
 ## Human Sense-making and triangulation
 
-* Documentation work in progress (See the repo's [[README for details|https://github.com/dermatologist/crisp-t]]
+* [[Human-Sense-making-and-triangulation|Human Sense-making and triangulation]] — connect patterns to theory with examples
 
 ## Collaborative Sense-making with AI (MCP Server)
 
-* Documentation work in progress (See the repo's [[README for details|https://github.com/dermatologist/crisp-t]]
+* [[Collaborative Sense-making with AI (MCP Server)]] — use MCP tools for assisted analysis
+
+## Future Plan
+
+* [[Future Plan]] — candidate methods and enhancements

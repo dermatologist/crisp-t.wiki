@@ -1,11 +1,11 @@
 ## Step 0:
 
-* Follow the [[Getting started]] instructions to install CRISP-T.
+* Follow the [[Getting Started]] instructions to install CRISP-T.
 
 ## Step 1: Download data
 
 * Download COVID narratives data to  `crisp_source` folder in home directory or current directory using `crisp --covid covidstories.omeka.net --source crisp_source`.
-* Download [[Psycological Effects of COVID|https://www.kaggle.com/datasets/hemanthhari/psycological-effects-of-covid]] dataset to `crisp_source` folder.
+* Download [[Psychological Effects of COVID|https://www.kaggle.com/datasets/hemanthhari/psycological-effects-of-covid]] dataset to `crisp_source` folder.
 
 ## Step 2: Data Import
 
