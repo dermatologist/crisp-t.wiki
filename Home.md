@@ -1,5 +1,7 @@
 # Welcome to the crisp-t wiki!
 
+* [[Examples]] — aggregated demo workflows
+
 * [[Getting Started]]
 
 ## Demos
@@ -50,3 +52,7 @@
 ## Glossary
 
 * [[Glossary]] — key objects and common flags
+
+## Method Selection Guide
+
+* [[Method-Selection-Guide|Method Selection Guide]] — pick the right analysis for your data
