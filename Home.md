@@ -46,3 +46,7 @@
 ## Future Plan
 
 * [[Future Plan]] — candidate methods and enhancements
+
+## Glossary
+
+* [[Glossary]] — key objects and common flags
