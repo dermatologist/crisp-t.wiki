@@ -1,6 +1,6 @@
 ## About
 
-WIP
+[[Topological Data Analysis (TDA)|https://en.wikipedia.org/wiki/Topological_data_analysis]] is a mathematical framework that extracts shape-based features from complex, high-dimensional data, revealing structures that traditional statistics might miss. One common approach is the ball method, where data points are covered with overlapping balls of a chosen radius, and their intersections form simplicial complexes that capture the dataset’s topology. By varying the radius and tracking how these complexes evolve, the ball method uncovers persistent features like clusters, loops, or voids that represent meaningful patterns in the data.
 
 ## Demo
 
@@ -72,7 +72,8 @@ For a fatigue dataset, a Ball Mapper graph colored by `fatigue_score` shows a cl
 ## References
 
 * Rudkin & Dlotko (2024) — TDABM methodology.
-* Mettler et al. (2025) — Computational text analysis reflection.
+* Chazal, F., & Michel, B. (2017). An introduction to Topological Data Analysis: Fundamental and practical aspects for data scientists. ArXiv. https://arxiv.org/abs/1710.04019
+* Smith, A. D., Dłotko, P., & Zavala, V. M. (2021). Topological data analysis: concepts, computation, and applications in chemical engineering. Computers & Chemical Engineering, 146, 107202.
 
 ## See Also
 
