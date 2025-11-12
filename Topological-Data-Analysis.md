@@ -1,24 +1,6 @@
 ## About
 
-[[Topological Data Analysis (TDA)|https://en.wikipedia.org/wiki/Topological_data_analysis]] is a mathematical framework that extracts shape-based features from complex, high-dimensional data, revealing structures that traditional statistics might miss. One common approach is the ball method, where data points are covered with overlapping balls of a chosen radius, and their intersections form simplicial complexes that capture the dataset’s topology. By varying the radius and tracking how these complexes evolve, the ball method uncovers persistent features like clusters, loops, or voids that represent meaningful patterns in the data.
-
-## Demo
-
-* [[Getting started]] page explains how to import your data.
-* If you want to use sample data, follow steps 0-3 from [[Covid narratives]] to download and import data.
-* Let us do a TDA analysis to see the shape of the data.
-* parameters to --tdabm are specified as follows: *outcome:varables:radius*
-
-```bash
-
-crispt --inp crisp_input --tdabm relaxed:self_time,sleep_bal,time_dp,travel_time:0.6 --out crisp_input
-
-````markdown
-# Topological Data Analysis
-
-## Overview
-
-Topological Data Analysis (TDA), specifically Ball Mapper (TDABM), in CRISP-T examines the geometric structure of high-dimensional numeric data to reveal connectivity, coverage, and local neighborhoods. This structural perspective can substantively enrich grounded theory by contextualizing qualitative categories within a global shape (e.g., identifying regions of outcome instability or dense thematic convergence).
+[[Topological Data Analysis (TDA)|https://en.wikipedia.org/wiki/Topological_data_analysis]] is a mathematical framework that extracts shape-based features from complex, high-dimensional data, revealing structures that traditional statistics might miss. One common approach is the ball method, where data points are covered with overlapping balls of a chosen radius, and their intersections form simplicial complexes that capture the dataset’s topology. By varying the radius and tracking how these complexes evolve, the ball method uncovers persistent features like clusters, loops, or voids that represent meaningful patterns in the data. TDABM in CRISP-T examines the geometric structure of high-dimensional numeric data to reveal connectivity, coverage, and local neighborhoods. This structural perspective can substantively enrich grounded theory by contextualizing qualitative categories within a global shape (e.g., identifying regions of outcome instability or dense thematic convergence).
 
 ## Implementation (TDABM)
 
@@ -30,6 +12,21 @@ crispviz --inp crisp_input --tdabm --out viz_out/
 ```
 
 Format: `Y_VAR:X_VARS:RADIUS` where `RADIUS` (default ~0.3) controls ball overlap. Output includes structural metadata and a PNG visualization.
+
+## Demo
+
+* [[Getting started]] page explains how to import your data.
+* If you want to use sample data, follow steps 0-3 from [[Covid narratives]] to download and import data.
+* Let us do a TDA analysis to see the shape of the data.
+* parameters to --tdabm are specified as follows: *outcome:varables:radius*
+
+```bash
+
+crispt --inp crisp_input --tdabm relaxed:self_time,sleep_bal,time_dp,travel_time:0.6 --out crisp_input
+crispviz --inp crisp_input --tdabm --out viz_out/
+
+```
+* The visualization will be saved as a .PNG file in viz_out/
 
 <p align="center">
   <img src="https://github.com/dermatologist/crisp-t/blob/develop/notes/tdabm.jpg" />
