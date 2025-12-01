@@ -24,16 +24,6 @@ Minimal textual-only installation:
 uv pip install crisp-t
 ```
 
-Start an analysis (import then assign topics):
-
-```bash
-crisp --source crisp_source --out crisp_input
-crisp --inp crisp_input --assign --out crisp_input
-crispviz --inp crisp_input --wordcloud --out viz_out/
-```
-
-Conceptual data model (see README for full diagram) integrates Documents + DataFrame => Corpus → Metadata (topics, clusters, coefficients) → Triangulation (Mettler et al., 2025; Rudkin & Dlotko, 2024).
-
 ### Include machine learning features for numeric data analysis (Recommended):
 
 ```bash
@@ -86,5 +76,3 @@ crisp --inp crisp_input --filters keywords=mask --topics
 crisp --inp crisp_input --print metadata --print decision_tree_accuracy
 crisp --inp crisp_input --print metadata --print regression_coefficients
 ```
-
-Inline citations: Topic modeling default (8 topics) guided by reflective methodology (Mettler et al., 2025). Structural shape exploration via Ball Mapper (Rudkin & Dlotko, 2024) can precede confirmatory modeling.
