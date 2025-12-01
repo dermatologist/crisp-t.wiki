@@ -57,7 +57,7 @@ pip install crisp-t[xg]
 crisp --source crisp_source --out crisp_input
 
 # 2. Textual exploration (topics + sentiment)
-crisp --inp crisp_input --topics --assign --sentiment --out crisp_input
+crisp --inp crisp_input --topics --assign --out crisp_input
 
 # 3. Numeric + predictive (requires [ml] extras)
 crisp --inp crisp_input --ml --regression --cart --kmeans --pca --out crisp_input
