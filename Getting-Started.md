@@ -18,11 +18,7 @@ python -m venv .venv && source .venv/bin/activate
 pip install crisp-t[ml]
 ```
 
-Minimal textual-only installation:
-
-```bash
-uv pip install crisp-t
-```
+## Advanced (Optional - Skip to data preparation below)
 
 ### Include machine learning features for numeric data analysis (Recommended):
 
