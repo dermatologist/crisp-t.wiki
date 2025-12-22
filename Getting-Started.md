@@ -45,6 +45,7 @@ pip install crisp-t[xg]
 * Copy all the textual data as *.txt* or *.pdf* files into this newly created directory. For example, each interview transcript is copied as a  TXT or PDF file.
 * Copy the numeric data as a single *.csv* file into this newly created directory.  Please note that only one CSV file with numeric data is currently supported.
 * Import data from crisp_source folder to crisp_input folder with: `crisp --source crisp_source --out crisp_input`. You may use any folder name.
+* Some data sources (e.g. survey data) may only have a single CSV file with free-text columns. In that case, use: `crisp --source crisp_source --unstructured <free_text_column_name>`. This creates CRISP documents from the text column.
 * Ignore warnings related to PDF files.
 * Data is now imported to `crisp_input`.
 * Use `--inp crisp_input` in all subsequent commands to use the imported dataset.
