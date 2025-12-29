@@ -4,6 +4,12 @@
 
 * [[Getting Started]]
 
+## Essential Reading
+
+* **[[Qualitative-Research-Philosophy]]** — Start here to understand the mindset behind CRISP-T.
+* **[[For-Review]]** — Current issues and new experimental ideas.
+
+
 ## Demos
 
 *  [[Covid narratives]]
