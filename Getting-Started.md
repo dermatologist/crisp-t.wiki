@@ -65,10 +65,10 @@ crisp --source crisp_source --out crisp_input
 crisp --inp crisp_input --topics --assign --out crisp_input
 
 # 3. Numeric + predictive (requires [ml] extras)
-crisp --inp crisp_input --ml --regression --cart --kmeans --pca --out crisp_input
+crisp --include relaxed,self_time,sleep_bal,time_dp,travel_time,home_env --kmeans
 
 # 4. Visualization
-crispviz --inp crisp_input --wordcloud --ldavis --pca --out viz_out/
+crispviz --inp crisp_input --wordcloud --ldavis --out viz_out/
 
 # 5. Semantic filtering (example keyword)
 crisp --inp crisp_input --filters keywords=mask --topics
