@@ -4,6 +4,71 @@
 
 Semantic filtering in CRISP-T aligns textual and numeric data by leveraging shared identifiers, metadata, and similarity-based retrieval. It supports grounded theory by enabling targeted examination of document subsets whose qualitative content can be compared against quantitative patterns (e.g., regression coefficients, cluster assignments).
 
+### 🔗 1. Linking by shared IDs
+
+If both your text file and your numeric CSV have a column called something like id, CRISP‑T automatically matches them.
+
+Example:
+
+Document 17 → “I felt anxious during the pandemic…”
+
+Row with id = 17 → age = 42, anxiety_score = 8, gender = female
+
+CRISP‑T merges these behind the scenes so that:
+
+When you open Document 17, CRISP‑T knows its numeric attributes
+
+When you filter numeric data, CRISP‑T can show only the matching documents
+
+This is the strongest and most reliable link.
+
+### 🔍 2. Simultaneous filtering (text + numeric)
+
+If the textual metadata includes keywords matching numeric column names, both datasets are filtered at the same time. For instance, if you have a text dataset of normal and phishing emails labelled with a "spam" topic as yes/no, and a numeric dataset with a "spam" column also marked yes/no, they will be filtered together.
+
+#### Implementation
+
+```
+# Filter documents by metadata
+for key, value in filters.items():
+    corpus.documents = [
+        d for d in corpus.documents
+        if d.metadata.get(key) == value
+    ]
+
+# If DataFrame exists, filter it using the same keys
+if corpus.dataframe is not None:
+    for key, value in filters.items():
+        if key in corpus.dataframe.columns:
+            corpus.dataframe = corpus.dataframe[corpus.dataframe[key] == value]
+
+```
+
+This allows you to:
+
+* Filter documents by numeric themes
+
+* Explore clusters where text and numbers overlap
+
+* Build mixed‑methods insights without manually coding everything
+
+CRISP‑T connects them in a graph too!
+
+These keyword links are fuzzy, but they help bridge qualitative and quantitative worlds.
+
+```
+# Create metadata nodes for each numeric column
+for col in df.columns:
+    graph.add_node(col, type="metadata")
+
+# Connect document → keyword → metadata
+for doc in corpus.documents:
+    for kw in doc.keywords:
+        if kw in df.columns:
+            graph.add_edge(doc.id, kw)
+            graph.add_edge(kw, col)
+```
+
 ## Components
 
 | Component | Mechanism | Purpose |
