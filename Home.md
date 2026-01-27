@@ -2,9 +2,9 @@
 
 * [[Examples]] — aggregated demo workflows
 
-* [[Getting Started]]
+### [[Getting Started]]
 
-* [[Steps]]
+### High level [[Steps]]
 
 ## Demos
 
