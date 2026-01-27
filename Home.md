@@ -4,6 +4,8 @@
 
 * [[Getting Started]]
 
+* [[Steps]]
+
 ## Demos
 
 *  [[Covid narratives]]
