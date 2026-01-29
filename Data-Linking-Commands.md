@@ -1,21 +1,17 @@
 # Data Linking Commands
 
-Linking is the core powerful feature of CRISP-T. It connects your unstructured text documents (e.g., interviews, field notes) to structured numeric data (e.g., demographics, survey scores, timestamps). This enables "triangulation"—analyzing text in the context of numbers, and vice versa.
+Linking is the core powerful feature of CRISP-T. It connects your unstructured text documents (e.g., interviews, field notes) to structured numeric data (e.g., demographics, survey scores, timestamps). This enables "triangulation"—analyzing text in the context of numbers, and vice versa. Once linked, you can perform **[Cross-Modal Analysis](Cross-Modal-analysis)** to predict qualitative codes from numeric variables.
 
 Linking commands are split between `crisp` (standard matching) and `crispt` (advanced time/embedding strategies).
 
-## 1. Keyword & ID Linking (`crisp`)
+## 1. Keyword & ID Linking (`crisp`) - Standard matching methods to link documents to DataFrame rows.
 These are the standard linking methods used during analysis commands with the `--linkage` flag.
 
 ### ID Linking
-Links a document to a DataFrame row if the document's ID matches a value in the DataFrame's `id` column. Best for surveys where each row has a corresponding text response.
-
-```bash
-crisp --inp ./corpus --linkage id --outcome score --regression
-```
+Links a document to a DataFrame row if the document's ID matches a value in the DataFrame's `id` column.
 
 ### Keyword Linking
-Links a document to a DataFrame row if the document contains a specific keyword. This is the default if `--linkage` is not specified but is often less precise than ID linking.
+Links a document to a DataFrame row if the document contains a specific keyword.
 
 ## 2. Temporal Linking (`crispt`)
 **Time-based analysis.** Link documents to data points based on timestamps.

@@ -22,6 +22,7 @@ This wiki provides detailed documentation for CRISP-T version 2.0.
 *   **[Data Analysis Commands](Data-Analysis-Commands)**: Perform text analysis (topics, sentiment, summaries) and numeric analysis (stats) using `crisp`.
 *   **[Machine Learning Commands](Machine-Learning-Commands)**: Run predictive models (regression, classification, LSTM) and clustering algorithms.
 *   **[Semantic Search Commands](Semantic-Search-Commands)**: Find documents by meaning, semantic chunks, similar documents, and more.
+*   **[Cross-Modal Analysis](Cross-Modal-analysis)**: Summarize cross-modal analysis capabilities, using text metadata as ML outcomes.
 
 ### Visualizing
 *   **[Visualization Commands](Visualization-Commands)**: Create publication-ready charts, word clouds, network graphs, and interactive plots with `crispviz`.
