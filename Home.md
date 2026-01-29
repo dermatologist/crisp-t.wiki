@@ -1,65 +1,33 @@
-# Welcome to the crisp-t wiki!
+# Welcome to the CRISP-T Wiki
 
-* [[Examples]] — aggregated demo workflows
+**CRISP-T** (Cross Industry Standard Process for Triangulation) is a comprehensive Python framework for analyzing textual and numerical data using advanced NLP, machine learning, and statistical techniques. It is designed for researchers and practitioners working with mixed-methods data in fields like qualitative research, social sciences, and healthcare.
 
-### [[Getting Started]]
+This wiki provides detailed documentation for CRISP-T version 2.0.
 
-### High level [[Steps]]
+## 📚 Documentation Sections
 
-## Demos
+### 1. Getting Data In
+*   **[Data Import Commands](Data-Import-Commands)**: Learn how to import your raw data (PDFs, TXT, CSV) into a CRISP-T corpus using `crisp --source`.
 
-*  [[Covid narratives]]
-*  [[Smishing dataset]]
-*  [[COVID19 Tweets]]
+### 2. Organizing & Preparing
+*   **[Data Linking Commands](Data-Linking-Commands)**: Link unstructured text documents to structured numeric data using IDs, keywords, time, or embeddings.
+*   **[Data Filtering Commands](Data-Filtering-Commands)**: Filter your corpus by metadata, time ranges, or relationships before analysis.
+*   **[Corpus Manipulation Commands](Corpus-Manipulation-Commands)**: Advanced tools to manage, inspect, and manually edit your corpus structure using `crispt`.
 
-## Methods
+### 3. Analyzing
+*   **[Data Analysis Commands](Data-Analysis-Commands)**: Perform text analysis (topics, sentiment, summaries) and numeric analysis (stats) using `crisp`.
+*   **[Machine Learning Commands](Machine-Learning-Commands)**: Run predictive models (regression, classification, LSTM) and clustering algorithms.
+*   **[Semantic Search Commands](Semantic-Search-Commands)**: Find documents by meaning, semantic chunks, similar documents, and more.
 
-### Textual
+### 4. Visualizing
+*   **[Visualization Commands](Visualization-Commands)**: Create publication-ready charts, word clouds, network graphs, and interactive plots with `crispviz`.
 
-* [[Latent Dirichlet Allocation]]
-* [[NLP based techniques]]
-* [[Summarization techniques]]
+### 5. Guides & Help
+*   **[Examples and Workflows](Examples-and-Workflows)**: Step-by-step guides for common research scenarios (Mixed Methods, Qualitative Analysis).
+*   **[Utilities and Troubleshooting](Utilities-and-Troubleshooting)**: Common flags, best practices, and solutions for common errors.
 
-  * Extractive summarization
-  * Abstractive summarization
+## 🌟 Key Philosophy: Triangulation
+CRISP-T facilitates **Methodological Triangulation** by allowing you to seamlessly move between qualitative (text) and quantitative (numbers) data. By linking these modalities, you can validate findings from one method with evidence from another, strengthening your research conclusions.
 
-### Numeric
-
-* [[Predictive Methods]]
-* [[DecisionTrees|Decision Trees]]
-* [[Regression]]
-* [[Clustering]]
-* [[Topological Data Analysis]]
-
-## Visualization
-
-* [[Visualization]] — figures and dashboards with `crispviz` (See repo [[README|https://github.com/dermatologist/crisp-t]])
-
-## Semantic filtering
-
-* [[Semantic-filtering|Semantic filtering]] — align text and numbers via shared IDs and filters (See repo [[README|https://github.com/dermatologist/crisp-t]])
-
-## Human Sense-making and triangulation
-
-* [[Human-Sense-making-and-triangulation|Human Sense-making and triangulation]] — connect patterns to theory with examples
-
-## Collaborative Sense-making with AI (MCP Server)
-
-* [[Collaborative Sense-making with AI (MCP Server)]] — use MCP tools for assisted analysis
-
-## Future Plan
-
-* [[Future Plan]] — candidate methods and enhancements
-
-## Glossary
-
-* [[Glossary]] — key objects and common flags
-
-## Method Selection Guide
-
-* [[Method-Selection-Guide|Method Selection Guide]] — pick the right analysis for your data
-
-## Optional Reading
-
-* [[Qualitative-Research-Philosophy]] — Start here to understand the mindset behind CRISP-T.
-* [[For-Review]] — Current issues and new experimental ideas.
+---
+*Latest version: v2.0*
