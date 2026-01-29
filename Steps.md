@@ -1,3 +1,4 @@
+# Steps
 * Collect data (e.g. in crisp_source folder). Data includes multiple text documents (txt or pdf) and ONE numeric CSV file with (optional) timestamps.
 * Import data into CRISP-T corpus and dataframe.
 * Perform linking between text and numeric data using various methods (id based, keyword based, time based, embedding based).
